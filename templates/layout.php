@@ -10,7 +10,7 @@ $flashSuccess = Session::flash('success');
 $flashError = Session::flash('error');
 $setupScripts = ['academic_periods.php', 'programs.php', 'rooms.php', 'subjects.php', 'faculty.php', 'course_offerings.php'];
 $setupMenuOpen = in_array($currentScript, $setupScripts, true);
-$pageTitle = ($title ?? 'Dashboard') . ' — AcadSync';
+$pageTitle = ($title ?? 'Dashboard') . ' — ePOCh';
 ?>
 <!doctype html>
 <html lang="en">
@@ -130,8 +130,8 @@ $pageTitle = ($title ?? 'Dashboard') . ' — AcadSync';
 <nav class="navbar navbar-expand-lg navbar-dark navbar-neust no-print">
     <div class="container-fluid px-3">
         <a class="navbar-brand fw-semibold d-flex align-items-center gap-2" href="<?= View::url('/') ?>">
-            <img class="app-logo" src="<?= View::rawUrl('/src/assets/logo.png') ?>" alt="AcadSync logo">
-            <span>AcadSync</span>
+            <img class="app-logo" src="<?= View::rawUrl('/src/assets/logo.png') ?>" alt="ePOCh logo">
+            <span>ePOCh</span>
         </a>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav">
             <span class="navbar-toggler-icon"></span>

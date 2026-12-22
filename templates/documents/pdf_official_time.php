@@ -10,7 +10,7 @@ use App\Core\View;
 <body>
     <div class="header">
         <h1>Nueva Ecija University of Science and Technology</h1>
-        <p>AcadSync • NEUST Peñaranda Off-Campus</p>
+        <p>ePOCh • NEUST Peñaranda Off-Campus</p>
         <h2>FACULTY OFFICIAL TIME (TEACHING SCHEDULE)</h2>
     </div>
     <table class="meta">

@@ -8,7 +8,7 @@ $isAdmin = Auth::isAdmin();
     <div class="card-body p-4 p-lg-5 text-white">
         <div class="row align-items-center g-4">
             <div class="col-lg-8">
-                <div class="badge text-dark mb-3 px-3 py-2" style="background:#f0b429;">AcadSync workspace</div>
+                <div class="badge text-dark mb-3 px-3 py-2" style="background:#f0b429;">ePOCh workspace</div>
                 <h1 class="display-6 fw-bold mb-2">Plan smarter. Schedule faster.</h1>
                 <p class="lead fs-6 text-white-50 mb-4">Manage academic schedules, resources, and reports from one clear workspace.</p>
                 <?php if ($activePeriod): ?>
