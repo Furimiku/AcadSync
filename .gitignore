@@ -1,0 +1,6 @@
+/vendor/
+.env
+/storage/documents/*.pdf
+/storage/documents/*.xlsx
+/storage/backups/*.sql
+/phpunit.result.cache
